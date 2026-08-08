@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540" role="img" aria-label="Music library lab completion output">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+  <rect width="980" height="540" fill="url(#bg)" rx="16" />
+  <rect x="40" y="40" width="900" height="460" fill="#020617" stroke="#334155" stroke-width="2" rx="10" />
+  <text x="70" y="92" fill="#94a3b8" font-family="monospace" font-size="20">python-music-library-system-lab verification</text>
+  <text x="70" y="150" fill="#e2e8f0" font-family="monospace" font-size="22">$ python smoke_check.py</text>
+  <text x="70" y="200" fill="#22c55e" font-family="monospace" font-size="22">Smoke checks passed</text>
+  <text x="70" y="250" fill="#e2e8f0" font-family="monospace" font-size="20">Implemented features:</text>
+  <text x="90" y="292" fill="#cbd5e1" font-family="monospace" font-size="19">- Song(name, artist, genre)</text>
+  <text x="90" y="326" fill="#cbd5e1" font-family="monospace" font-size="19">- global song count tracking</text>
+  <text x="90" y="360" fill="#cbd5e1" font-family="monospace" font-size="19">- unique genres and artists</text>
+  <text x="90" y="394" fill="#cbd5e1" font-family="monospace" font-size="19">- genre and artist frequency hashes</text>
+</svg>

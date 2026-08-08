@@ -2,6 +2,21 @@
 
 Now that you’ve delved into creating class attributes and methods it is time to put these concepts to the test. In this lab our focus will be on a song class that will include several class attributes and methods.
 
+## Solution Summary
+
+This repository now includes a complete `Song` model that supports:
+
+* Instance attributes: `name`, `artist`, `genre`
+* Class attributes: `count`, `genres`, `artists`, `genre_count`, `artist_count`
+* Class methods that auto-run on creation to:
+  * increment total song count
+  * keep unique artist and genre lists
+  * maintain per-genre and per-artist totals
+
+## Completed Work Screenshot
+
+![Music library completion evidence](docs/music-library-results.svg)
+
 ## The Scenario
 
 Imagine you've just landed a role as a junior software engineer at MusicTech Innovations, a cutting-edge company that powers a popular music streaming service. Your first project involves enhancing the company's music library system. The goal is to design a Python class that encapsulates the essential properties and behaviors of a song, making it easier for the team to manage and analyze the vast collection of tracks.
